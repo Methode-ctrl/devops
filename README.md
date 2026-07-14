@@ -47,15 +47,6 @@ python -m venv env
 pip install -r requirements.txt
 ```
 
-**Linux/macOS :**
-
-```bash
-git clone https://github.com/<utilisateur>/<depot>.git
-cd <depot>
-python3 -m venv env
-source env/bin/activate
-pip install -r requirements.txt
-```
 
 ## Utilisation
 
