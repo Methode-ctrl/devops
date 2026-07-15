@@ -48,7 +48,7 @@ pip install -r requirements.txt
 ```
 
 
-## Utilisation
+## Utilisation ee
 
 ```bash
 python manage.py migrate
